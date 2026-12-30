@@ -8,13 +8,18 @@ local M = {}
 
 -- Floating Windows
 local waywall = require("waywall")
+local show_ninbot = false
+
+M.show_floating = function(choice)
+    show_ninbot = choice
+    waywall.show_floating(choice)
+end
 
 M.setup = function(config, cfg)
     cfg = cfg or {}
     cfg.timer_length = cfg.timer_length or 10
     local nb = 0
     local original = config.actions["*-C"]
-    local show_ninbot = false
 
     if cfg.hide_in_menu then
         waywall.listen("state", function()

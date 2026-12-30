@@ -36,3 +36,4 @@ return config
 
 Set `timer_length` to 0 to show Ninjabrain Bot without it hiding.
 Set `hide_in_menu` to true to have Ninjabrain Bot only show for that duration when it's in your menu.
+Use the .show_floating api to override show/hiding Ninjabrain Bot in the menu and in replacement for waywall.show_floating.
