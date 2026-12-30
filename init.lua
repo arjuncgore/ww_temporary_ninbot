@@ -10,9 +10,9 @@ local M = {}
 local waywall = require("waywall")
 local show_ninbot = false
 
-M.show_floating = function(choice)
-    show_ninbot = choice
-    waywall.show_floating(choice)
+M.show_floating = function(ninbot_shown)
+    show_ninbot = ninbot_shown
+    return waywall.show_floating(ninbot_shown)
 end
 
 M.setup = function(config, cfg)
