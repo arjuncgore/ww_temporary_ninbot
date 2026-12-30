@@ -10,7 +10,8 @@ return {
     url = "https://github.com/arjuncgore/ww_temporary_ninbot",
     config = function(config),
         require("temporary_ninbot").setup(config, {
-        timer_length = 10
+        timer_length = 10,
+        hide_in_menu = false,
     })
     end,
     name = "temporary_ninbot",
@@ -27,9 +28,11 @@ git clone https://github.com/arjuncgore/ww_temporary_ninbot ~/.config/waywall/te
 ```lua
 -- rest of config
 require("temporary_ninbot").setup(config, {
-        timer_length = 10
+        timer_length = 10,
+        hide_in_menu = false,
     })
 return config
 ```
 
 Set `timer_length` to 0 to show Ninjabrain Bot without it hiding.
+Set `hide_in_menu` to true to have Ninjabrain Bot only show for that duration when it's in your menu.
